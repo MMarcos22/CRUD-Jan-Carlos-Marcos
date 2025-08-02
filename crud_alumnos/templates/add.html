@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Agregar Alumno</title>
+</head>
+<body>
+    <h1>Agregar Alumno</h1>
+    <form method="post">
+        Nombre: <input type="text" name="nombre"><br>
+        Apellido: <input type="text" name="apellido"><br>
+        Edad: <input type="number" name="edad"><br>
+        <input type="submit" value="Agregar">
+    </form>
+    <a href="{{ url_for('index') }}">Volver</a>
+</body>
+</html>
+
+<head>
+    <title>Lista de Alumnos</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
